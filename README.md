@@ -86,7 +86,7 @@ EnerLink 采用“公开基础能力 + 商业授权能力”的产品策略。
 
 - [公开产品概览](docs/01_public_overview.md)
 - [开源边界](docs/02_open_source_boundary.md)
-- [GitHub 与 Git 操作说明](docs/03_git_github_workflow.md)
+- [Gitee 与 Git 操作说明](docs/03_gitee_git_workflow.md)
 - [联系方式](docs/04_contact.md)
 
 ## 仓库说明
