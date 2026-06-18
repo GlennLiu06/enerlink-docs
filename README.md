@@ -1,8 +1,14 @@
+<p align="center">
+  <img src="assets/organization-logo.png" alt="EnerLink Logo" width="120">
+</p>
+
 # EnerLink
 
 EnerLink 是面向新能源、电力自动化、工业物联网场景的工业协议接入能力平台，目标是把协议接入、点表管理、报文解析、诊断回放和 SDK 集成做成可复用的工程能力。
 
 它不是大而全的 SCADA、EMS 平台或低代码组态工具，而是更靠近工程现场的协议能力层：帮助开发者、集成商和设备厂商更快接入 IEC104、Modbus、MQTT 等工业协议，并把这些能力复用到调试工具、SDK、网关和企业私有化场景中。
+
+![EnerLink 组织宣传图](assets/organization-poster.png)
 
 ## 项目目标
 
